@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+<body bgcolor="pink">
+    <center>
+        <form>
+            <fieldset width="1300px" height="600px">
+                <h1>SMIT ADMISSION FORM</h1>
+                <table width="1300px" height="600px">
+
+                    <tr>
+                        <th>
+                            <label>Search here:
+                                <input type="text" placeholder="Enter this search"></label>
+                        </th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="fn">Full Name :</label>
+                            <input type="text" id="fn" required size="30">
+                        </td>
+                        <td>
+                            <label for="father'n">Father Name :</label>
+                            <input type="text" id="father'n" required size="30">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="pass">Password:</label>
+                            <input placeholder="Enter your Password" type="password" name="password" id="pass" required>
+                        </td>
+                        <td>
+                            <label for="email">Email :</label>
+                            <input type="email" name="email" id="email" required size="35">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="phone">Phone:</label>
+                            <input placeholder="xxxxxxxxxxx" type="number" name="phone" id="phone" required>
+                        </td>
+                        <td>
+                            <label for="Telephone">Telephone :</label>
+                            <input type="tel" name="Telephone" id="Telephone" required size="30">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="cnic">CNIC:</label>
+                            <input placeholder="xxxxxxxxxxxxxx" type="number" name="cnic" id="cnic" required size="30">
+                        </td>
+                        <td>
+                            <label for="fcnic">Father CNIC:</label>
+                            <input placeholder="xxxxxxxxxxxxxx" type="number" name="fcnic" id="fcnic" size="30">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label> Select your City :
+                                <select id="city-select" name="city" required>
+                                    <option value="">--Please choose an option--</option>
+                                    <option value="karachi">Karachi</option>
+                                    <option value="lahore">Lahore</option>
+                                    <option value="islamabad" disabled>Islamabad</option>
+                                    <option value="faisalabad">Faisalabad</option>
+                                    <option value="rawalpindi">Rawalpindi</option>
+                                    <option value="multan">Multan</option>
+                                    <option value="peshawar">Peshawar</option>
+                                    <option value="quetta">Quetta</option>
+                                    <option value="hyderabad">Hyderabad</option>
+                                    <option value="sialkot">Sialkot</option>
+                                    <option value="gujranwala">Gujranwala</option>
+                                    <option value="sargodha">Sargodha</option>
+                                    <option value="sukkur">Sukkur</option>
+                                    <option value="larkana">Larkana</option>
+                                    <option value="bahawalpur">Bahawalpur</option>
+                                </select>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>Date of Birth: <input type="date" value="Data" required></label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Gender: <br>
+                            <input type="radio" name="gender" id="Male" value="male">
+                            <label for="Male">Male</label>
+                            <input type="radio" name="gender" id="Female" value="female">
+                            <label for="Female">Female</label>
+                            <input type="radio" name="gender" id="Other" value="other">
+                            <label for="Other">Other</label> <br><br>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>Select your Course:<br>
+                                <select id="Courses select" name="Course" multiple required>
+                                    <option value="Artificial Intelligence">Artificial Intelligence </option>
+                                    <option value=" Web & Mobile Development"> Web & Mobile Development</option>
+                                    <option value=" UI/UX Design"> UI/UX Design</option>
+                                    <option value="Digital Marketing">Digital Marketing</option>
+                                    <option value="Graphics Designing">Graphics Designing</option>
+                                    <option value=" Video Content Creation"> Video Content Creation</option>
+                                    <option value=" Cloud Data Engineering"> Cloud Data Engineering</option>
+                                </select>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><br>
+                            <label>Address: <br>
+                                <textarea rows="3" cols="20" placeholder="Enter your Address"
+                                    required></textarea></label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><br>
+                            <label>Religion: <input type="Religion" size="10" required></label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="lastQualification">Last Qualification:</label>
+                            <select id="lastQualification" name="lastQualification" required>
+                                <option value="">-- Select --</option>
+                                <option value="Grade 5-8">Grade 5-8</option>
+                                <option value="Matric">Matric</option>
+                                <option value="Intermediate">Intermediate</option>
+                                <option value="Undergraduate">Undergraduate</option>
+                                <option value="Graduate">Graduate</option>
+                                <option value="masters">masters</option>
+                                <option value="PHD">PHD</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> <br>
+                            <label>Upload your Image <br><br>
+                                <input type="file" name="user Image" required></label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><br><br>
+                            <input type="reset" name="reset" value="Reset Form" style=background:pink>
+                            <input type="submit" name="Submit" value="Submit Form" style=background:pink>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+        </form>
+    </center>
+</body>
+
+</html>
